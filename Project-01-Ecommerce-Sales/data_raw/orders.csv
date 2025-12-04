@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,quantity,order_date,order_status,total_amount,currency
+1001,5001,2001,2,2023-01-05,completed,49.98,USD
+1002,5002,2003,1,01/07/2023,Completed,19.99,usd
+1003,5003,2002,3,2023/01/09,returned,NOT_AVAILABLE,USD
+1004,5005,2005,1,2023-13-01,completed,29.99,EUR
+1005,,2004,2,2023-01-11,,39.98,usd
+1006,5008,2003,5,2023-01-011,pending,99.95,USD
+1007,5003,9999,1,2023-01-12,completed,9.99,USD
+1008,5010,2001,2,20230113,completed,49.98,usd
+1009,5009,2002,,2023-01-14,canceled,29.99,USD
+1010,5007,2001,2,2023-01-15,Completed,49.98,USD

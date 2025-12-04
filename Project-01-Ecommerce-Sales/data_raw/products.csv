@@ -1,0 +1,9 @@
+product_id,product_name,category,price
+2001,"Wireless Mouse","electronics",24.99
+2002,"USB Keyboard","Electrnics",29.99
+2003,"Laptop Stand","electronics ",19.99
+2004,"Desk Lamp","home-office",19.99
+2005,"Noise Cancelling Headphones","Electronics",29.990
+2006,"Gaming Chair",,159.99
+2007,"Monitor 24 inch"," electronics",129.99
+9999,"UNKNOWN PRODUCT","Misc",0

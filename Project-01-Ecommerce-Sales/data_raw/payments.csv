@@ -1,0 +1,10 @@
+payment_id,order_id,payment_method,payment_date,payment_amount,status
+7001,1001,credit_card,2023-01-05,49.98,successful
+7002,1002,paypal,2023/01/07,19.99,Successful
+7003,1003,Credit Card,01-09-2023,49.99,failed
+7004,1004,credit_card,2023-01-10,29.99,successful
+7005,1006,,2023-01-11,99.95,pending
+7006,1008,paypal,20230113,49.98,successful
+7007,1009,credit_card,2023-01-14,29.99,FAILED
+7008,1010,bank_transfer,2023-01-15,49.98,successful
+7009,1005,credit_card,INVALID_DATE,39.98,successful

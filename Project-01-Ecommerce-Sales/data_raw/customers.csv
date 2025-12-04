@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,signup_date,country
+5001,John,Smith,john.smith@example.,2023-01-01,USA
+5002,Sarah,Connor,s.connor@example.com,01/03/2023,US
+5003,Michael,,mike@@mail.com,2023/01/04,United States
+5004,Linda,Hill,,2023-01-05,
+5005,David,Chan,dchan@example.com,2023-14-01,USA
+5006,Ana,Lopez,ana.lopez@example,2023-01-08,Mex
+5007,Tom,Reed,tom.reed@example.com,2023-01-09,CA
+5008,,,,2023-01-10,USA
+5009,Rachel,Green,rgreen@example.com,20230111,United-States
+5010,Jessica,Stone,jessica.stone@mail,2023-01-12,US
